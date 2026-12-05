@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Craft &amp; Code ZA — Websites that grow small businesses</title>
+<meta name="description" content="Craft & Code ZA designs fast, beautiful websites for South African small businesses — with online bookings, payments and new revenue streams built in.">
+<meta property="og:title" content="Craft & Code ZA — Websites that grow small businesses">
+<meta property="og:description" content="Fast, beautiful websites that turn visitors into bookings, enquiries and paying customers.">
+<meta property="og:url" content="https://craftncode.co.za/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E0F13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23FF7A4D'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='19' text-anchor='middle' fill='%230E0F13'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E0F13;--paper:#F4F2EC;--acc:#FF7A4D;--card:#17181E;--line:#262830;--muted:#B4B1A9;--soft:#A9A69E}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0;letter-spacing:-0.02em}
+p{margin:0}
+a{color:var(--acc);text-decoration:none}
+img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-left:24px;padding-right:24px}
+.section{padding-top:112px;padding-bottom:112px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.h2{font-size:clamp(32px,4.4vw,56px);line-height:1.05}
+.lead{font-size:18px;line-height:1.6;color:var(--muted)}
+.grid{display:grid;gap:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:16px 28px;border-radius:999px;font-weight:600;font-size:17px;border:0;cursor:pointer;font-family:inherit;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,filter .3s}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.btn-acc{background:var(--acc);color:var(--ink)}
+.btn-light{background:var(--paper);color:var(--ink)}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-ghost{color:var(--paper);border:1px solid #3A3C45}
+.lift{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s}
+.lift:hover{transform:translateY(-10px) scale(1.02);border-color:var(--acc)!important;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px var(--acc)}
+.lift h3,.row b{transition:color .25s}
+.lift:hover h3,.row:hover b{color:var(--acc)}
+.row{transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,background-color .3s}
+.row:hover{transform:translateX(10px);border-color:var(--acc)!important;background-color:#1A1B22!important}
+.step{transition:transform .3s}.step:hover{transform:translateY(-6px)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+
+/* nav */
+.nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--paper);font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px}
+.logo-mark{width:32px;height:32px;border-radius:9px;background:var(--acc);display:inline-flex;align-items:center;justify-content:center;color:var(--ink);font-size:18px}
+.za{font-size:13px;font-weight:600;color:var(--acc);border:1px solid #3A3C45;border-radius:6px;padding:2px 6px}
+.links{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px}
+.links a.l{color:#C9C6BE;transition:color .2s}.links a.l:hover{color:var(--paper)}
+.links .btn{min-height:44px;padding:11px 20px;font-size:15px}
+@media (max-width:820px){.links a.l{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:64px;align-items:center;padding-top:64px;padding-bottom:96px}
+.hero-copy{display:flex;flex-direction:column;gap:28px}
+.pill{align-self:flex-start;border:1px solid #34363F;padding:8px 14px;border-radius:999px}
+.hero h1{font-size:clamp(42px,6vw,80px);line-height:1.0;font-weight:700}
+.hero h1 span{color:var(--acc)}
+.hero .lead{font-size:20px;max-width:540px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.ticks{display:flex;flex-wrap:wrap;gap:20px;font-size:14px;color:#8F8C85}
+.mock-wrap{position:relative;padding:24px 0}
+.browser{background:#1A1C23;border:1px solid #2B2D35;border-radius:18px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.bar{display:flex;gap:8px;align-items:center;padding:14px 18px;border-bottom:1px solid #2B2D35}
+.dot{width:11px;height:11px;border-radius:50%;background:#3A3C45}
+.url{margin-left:14px;flex:1;background:var(--ink);border-radius:8px;padding:7px 12px;font-size:12px;color:#8F8C85}
+.demo{background:#FBF4EA;color:#2A1E16;padding:32px;display:flex;flex-direction:column;gap:18px}
+.demo-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;gap:12px}
+.demo h3{font-size:34px;line-height:1.05}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tiles div{height:90px;border-radius:12px}
+.toast{position:absolute;background:var(--paper);color:var(--ink);border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.4);font-size:13px}
+.toast-a{left:-16px;bottom:0;padding:14px 18px;display:flex;gap:12px;align-items:center}
+.toast-b{right:-8px;top:0;padding:12px 16px}
+.check{width:36px;height:36px;border-radius:10px;background:var(--acc);display:inline-flex;align-items:center;justify-content:center}
+@media (max-width:600px){.toast-a{left:8px}.toast-b{right:8px}}
+
+/* light band */
+.light{background:var(--paper);color:var(--ink)}
+.compare{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.cmp{border-radius:22px;padding:36px;display:flex;flex-direction:column;gap:18px}
+.cmp p{font-size:18px;line-height:1.7}
+
+/* cards */
+.head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
+.cards4{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:16px;min-height:250px}
+.card .n{font-family:'Space Grotesk',sans-serif;font-size:15px;color:var(--acc);font-weight:600}
+.card h3{font-size:24px}
+.card p{font-size:16px;line-height:1.6;color:var(--soft)}
+
+.band{background:#15161C;border-top:1px solid #23252C;border-bottom:1px solid #23252C}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:64px;align-items:start}
+.rows{display:flex;flex-direction:column;gap:12px}
+.row{display:flex;gap:20px;align-items:center;background:var(--ink);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.row .ic{flex:none;width:48px;height:48px;border-radius:14px;background:#24211F;color:var(--acc);display:inline-flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px}
+.row b{font-size:18px;display:block;margin-bottom:4px}
+.row span.d{font-size:15px;color:var(--soft);line-height:1.5}
+
+.work{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.wcard{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.wtop{height:230px;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.wtop small{font-size:13px;font-weight:600;opacity:.75}
+.wtop strong{font-family:'Space Grotesk',sans-serif;font-size:30px;line-height:1.05}
+.wbot{padding:24px 28px}
+.wbot b{font-size:18px;display:block;margin-bottom:6px}
+.wbot span{font-size:15px;color:var(--soft)}
+
+.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px}
+.step{display:flex;flex-direction:column;gap:14px;border-top:2px solid var(--ink);padding-top:24px}
+.step .num{font-family:'Space Grotesk',sans-serif;font-size:48px;font-weight:700;color:#C24A1F}
+.step h3{font-size:22px}
+.step p{font-size:16px;line-height:1.6;color:#4A4843}
+
+/* pricing */
+.plans{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:24px;max-width:940px;margin:0 auto;width:100%}
+.plan{border-radius:24px;padding:40px 36px;display:flex;flex-direction:column;gap:22px;border:1px solid var(--line)}
+.plan.dark{background:var(--card);color:var(--paper)}
+.plan.pop{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.plan-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.plan h3{font-size:24px}
+.badge{font-size:12px;font-weight:600;background:var(--ink);color:var(--paper);padding:6px 12px;border-radius:999px}
+.price small{display:block;font-size:14px;opacity:.7}
+.price strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:44px;line-height:1.1}
+.plan ul{list-style:none;padding:0;margin:0;font-size:15px;line-height:2}
+.plan .btn{margin-top:auto;width:100%}
+.care{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px 36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:32px;align-items:start}
+.care-card{background:var(--ink);border:1px solid #2B2D35;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.care-card .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.care-card b.p{font-family:'Space Grotesk',sans-serif;font-size:30px}
+.care-card ul{list-style:none;padding:0;margin:0;font-size:15px;line-height:1.9;color:#C9C6BE}
+
+/* faq */
+.faq{max-width:880px;margin:0 auto}
+details{border-bottom:1px solid #2B2D35}
+summary{list-style:none;cursor:pointer;font-weight:600;font-size:19px;padding:24px 0;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:var(--acc);font-size:24px;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{font-size:17px;line-height:1.65;color:var(--muted);padding-bottom:24px}
+
+/* contact */
+.cta{background:var(--acc);color:var(--ink);border-radius:32px;padding:clamp(32px,6vw,80px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:48px;align-items:center}
+.cta h2{font-size:clamp(34px,5vw,64px);line-height:1.0}
+.cta p{font-size:19px;line-height:1.55;color:#2A1A12}
+form{background:var(--ink);color:var(--paper);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px}
+label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600}
+input,textarea{font:16px Inter,sans-serif;padding:14px 16px;border-radius:12px;border:1px solid #3A3C45;background:var(--card);color:var(--paper);min-height:48px}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--acc);outline:none}
+.form-note{font-size:13px;color:#8F8C85;text-align:center}
+.thanks{display:none;text-align:center;font-size:17px;line-height:1.6;padding:24px 0}
+
+footer{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;font-size:14px;color:#8F8C85;border-top:1px solid #23252C;padding-top:32px;padding-bottom:48px}
+footer a{color:#8F8C85}footer a:hover{color:var(--paper)}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.lift:hover,.row:hover,.btn:hover,.step:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="wrap nav">
+  <a href="#top" class="logo" aria-label="Craft &amp; Code ZA home"><span class="logo-mark">C</span>Craft &amp; Code <span class="za">ZA</span></a>
+  <nav class="links" aria-label="Main">
+    <a class="l" href="#services">Services</a>
+    <a class="l" href="#revenue">New revenue</a>
+    <a class="l" href="#process">How it works</a>
+    <a class="l" href="#pricing">Pricing</a>
+    <a class="btn btn-light" href="#contact">Book a free call</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="wrap hero">
+  <div class="hero-copy">
+    <span class="eyebrow pill">Websites for small businesses</span>
+    <h1>Your website should <span>make you money</span> while you sleep.</h1>
+    <p class="lead">We design fast, beautiful websites that turn visitors into bookings, enquiries and paying customers — and open revenue streams your business has never had before.</p>
+    <div class="ctas">
+      <a class="btn btn-acc" href="#contact">Get my free website plan
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="#work">See example designs</a>
+    </div>
+    <div class="ticks"><span>✓ Live in as little as 2 weeks</span><span>✓ No tech skills needed</span><span>✓ You own your site</span></div>
+  </div>
+  <div class="mock-wrap" aria-hidden="true">
+    <div class="browser">
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">rosasbakery.example</span></div>
+      <div class="demo">
+        <div class="demo-top"><span style="font-family:'Space Grotesk',sans-serif;font-size:18px">Rosa’s Bakery</span><span style="color:#7A6656">Menu · Order · Visit</span></div>
+        <h3>Fresh sourdough,<br>delivered by 8am.</h3>
+        <div class="tiles"><div style="background:#E9C9A0"></div><div style="background:#D9A877"></div><div style="background:#C08457"></div></div>
+        <span style="align-self:flex-start;background:#2A1E16;color:#FBF4EA;padding:11px 18px;border-radius:999px;font-size:13px;font-weight:600">Order for tomorrow</span>
+      </div>
+    </div>
+    <div class="toast toast-a"><span class="check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0E0F13" stroke-width="2.2" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg></span><span><b>New enquiry received</b><br><span style="color:#5C5A55">via your website · 2 min ago</span></span></div>
+    <div class="toast toast-b"><b>Booking confirmed</b> · Sat 10:00</div>
+  </div>
+</section>
+
+<section class="light section">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:56px">
+    <h2 class="h2 reveal" style="max-width:900px">Most small business websites are a brochure. <span style="color:#8A8780">Yours should be a salesperson.</span></h2>
+    <div class="grid compare reveal">
+      <div class="cmp" style="border:1px solid #D8D5CC">
+        <span class="eyebrow" style="color:#6B6861">Without us</span>
+        <p style="color:#3E3C38">Customers can’t find you on Google.<br>Enquiries get lost in DMs and missed calls.<br>Every sale depends on someone walking in.<br>Your site looks dated on a phone.</p>
+      </div>
+      <div class="cmp" style="background:var(--ink);color:var(--paper)">
+        <span class="eyebrow">With us</span>
+        <p style="color:#D9D6CE">You show up when locals search.<br>Bookings and payments arrive 24/7.<br>You earn beyond your opening hours.<br>A site you’re proud to share.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="wrap section" style="display:flex;flex-direction:column;gap:56px">
+  <div class="head-row reveal">
+    <h2 class="h2" style="max-width:640px">Everything your business needs to win online.</h2>
+    <p class="lead" style="max-width:400px">One team. One price. We handle the design, writing, setup and launch — you run your business.</p>
+  </div>
+  <div class="grid cards4 reveal">
+    <div class="card lift"><span class="n">01</span><h3>Stunning websites</h3><p>Custom-designed, mobile-first sites that load fast and make a lasting first impression.</p></div>
+    <div class="card lift"><span class="n">02</span><h3>Online bookings &amp; payments</h3><p>Let customers book and pay in seconds — no more back-and-forth messages.</p></div>
+    <div class="card lift"><span class="n">03</span><h3>WhatsApp &amp; enquiries</h3><p>Click-to-chat buttons and smart forms that turn visitors into real leads you can follow up.</p></div>
+    <div class="card lift"><span class="n">04</span><h3>Get found on Google</h3><p>Local SEO and Google Business Profile setup so nearby customers find you first.</p></div>
+  </div>
+</section>
+
+<section id="revenue" class="band section">
+  <div class="wrap split">
+    <div class="reveal" style="display:flex;flex-direction:column;gap:24px">
+      <span class="eyebrow">New revenue streams</span>
+      <h2 class="h2">Five new ways to get paid — built right into your site.</h2>
+      <p class="lead">We don’t just make you look good. We look at your business and build in the ways customers can spend money with you online that you’re missing today.</p>
+      <a href="#contact" style="font-weight:600;font-size:17px;min-height:44px;display:inline-flex;align-items:center">Find my missing revenue →</a>
+    </div>
+    <div class="rows reveal">
+      <div class="row"><span class="ic">01</span><span><b>Pay-online links</b><span class="d">Let customers pay upfront for orders, quotes and services with a simple, secure link.</span></span></div>
+      <div class="row"><span class="ic">02</span><span><b>Bookings with deposits</b><span class="d">Fewer no-shows, with money in the bank before the appointment.</span></span></div>
+      <div class="row"><span class="ic">03</span><span><b>Gift vouchers</b><span class="d">Cash today, a returning customer tomorrow.</span></span></div>
+      <div class="row"><span class="ic">04</span><span><b>Memberships &amp; subscriptions</b><span class="d">Predictable monthly income from your most loyal customers.</span></span></div>
+      <div class="row"><span class="ic">05</span><span><b>Lead capture &amp; email</b><span class="d">Turn visitors into a list you can sell to again and again.</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="wrap section" style="display:flex;flex-direction:column;gap:48px">
+  <h2 class="h2 reveal">Built for businesses like yours.</h2>
+  <div class="grid work reveal">
+    <div class="wcard lift"><div class="wtop" style="background:#F2D7B3;color:#2A1E16"><small>Example concept · Bakery</small><strong>Fresh bread, ordered by 8pm.</strong></div><div class="wbot"><b>Café &amp; bakery</b><span>Pre-orders, delivery and gift boxes.</span></div></div>
+    <div class="wcard lift"><div class="wtop" style="background:#1F3B34;color:#EAF3EE"><small>Example concept · Salon</small><strong>Book your glow-up in 30 seconds.</strong></div><div class="wbot"><b>Hair &amp; beauty salon</b><span>Bookings, deposits and memberships.</span></div></div>
+    <div class="wcard lift"><div class="wtop" style="background:#DCE4FF;color:#14213D"><small>Example concept · Trades</small><strong>Leak fixed today. Quote in minutes.</strong></div><div class="wbot"><b>Plumber &amp; trades</b><span>Instant quotes and Google visibility.</span></div></div>
+  </div>
+  <!-- Add a real client testimonial here when you have one:
+  <blockquote style="border:1px dashed #3A3C45;border-radius:22px;padding:32px;margin:0;font-size:20px;line-height:1.5">“Quote” <br><small style="color:#8F8C85">— Name, Business</small></blockquote>
+  -->
+</section>
+
+<section id="process" class="light section">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:56px">
+    <h2 class="h2 reveal" style="max-width:760px">From first call to first sale in four simple steps.</h2>
+    <div class="grid steps reveal">
+      <div class="step"><span class="num">01</span><h3>Free strategy call</h3><p>We learn your business, your customers and where the money is.</p></div>
+      <div class="step"><span class="num">02</span><h3>Design you’ll love</h3><p>You see your new site before it’s built — and we refine it together.</p></div>
+      <div class="step"><span class="num">03</span><h3>Build &amp; launch</h3><p>We write, build, connect payments and launch. You just say yes.</p></div>
+      <div class="step"><span class="num">04</span><h3>Grow</h3><p>We track what’s working and keep improving to bring in more sales.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="wrap section" style="display:flex;flex-direction:column;gap:56px">
+  <div class="reveal" style="display:flex;flex-direction:column;gap:16px;align-items:center;text-align:center">
+    <h2 class="h2">Simple pricing. No surprises.</h2>
+    <p class="lead">Pick a starting point — we’ll tailor it on your free call.</p>
+  </div>
+  <div class="grid plans reveal">
+    <div class="plan dark lift">
+      <div class="plan-head"><h3>Starter</h3></div>
+      <p style="font-size:16px;opacity:.8">A beautiful site that gets you found.</p>
+      <p class="price"><small>from</small><strong>R6 500</strong><small>once-off · ready in 2–3 weeks</small></p>
+      <ul><li>✓ Up to 5 pages</li><li>✓ Mobile-first design</li><li>✓ Google Business setup</li><li>✓ Contact &amp; WhatsApp button</li></ul>
+      <a class="btn btn-light" href="#contact">Start with Starter</a>
+    </div>
+    <div class="plan pop lift">
+      <div class="plan-head"><h3>Growth</h3><span class="badge">Most popular</span></div>
+      <p style="font-size:16px;opacity:.8">Your site starts taking money.</p>
+      <p class="price"><small>from</small><strong>R12 500</strong><small>once-off · ready in 3–4 weeks</small></p>
+      <ul><li>✓ Everything in Starter</li><li>✓ Online bookings &amp; payments</li><li>✓ Gift vouchers</li><li>✓ Local SEO package</li></ul>
+      <a class="btn btn-dark" href="#contact">Start with Growth</a>
+    </div>
+  </div>
+  <div class="care reveal" id="care">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <span class="eyebrow">Monthly care plans</span>
+      <h3 style="font-size:30px;line-height:1.1">We look after your site, so you can look after your business.</h3>
+      <p style="font-size:16px;line-height:1.6;color:var(--soft)">Add a care plan to any website. Month-to-month, cancel anytime.</p>
+    </div>
+    <div class="care-card lift">
+      <div class="top"><h3 style="font-size:22px">Essential Care</h3><span><b class="p">R499</b><span style="font-size:14px;color:var(--soft)">/month</span></span></div>
+      <ul><li>✓ Fast, secure hosting &amp; SSL</li><li>✓ Daily backups</li><li>✓ Software &amp; security updates</li><li>✓ Up to 30 min of edits a month</li></ul>
+    </div>
+    <div class="care-card lift">
+      <div class="top"><h3 style="font-size:22px">Growth Care</h3><span><b class="p">R999</b><span style="font-size:14px;color:var(--soft)">/month</span></span></div>
+      <ul><li>✓ Everything in Essential</li><li>✓ Up to 2 hours of edits a month</li><li>✓ Monthly visitors &amp; sales report</li><li>✓ Google Business Profile updates</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap faq" style="padding-top:24px;padding-bottom:112px">
+  <h2 class="reveal" style="font-size:clamp(30px,3.6vw,44px);margin-bottom:24px">Questions, answered.</h2>
+  <div class="reveal">
+    <details open><summary>I’m not technical. Will I be able to manage it?</summary><p>Yes. We set everything up, train you in a short call, and you can update text, prices and photos yourself — or just message us and we’ll do it.</p></details>
+    <details><summary>How long does it take?</summary><p>Starter sites usually go live in 2–3 weeks, and Growth sites with bookings and payments in 3–4 weeks.</p></details>
+    <details><summary>Do I need to write the content or take photos?</summary><p>No. We write the words for you, and we can source photos or guide you through taking great ones on your phone.</p></details>
+    <details><summary>Will people actually find my website on Google?</summary><p>Every site is built for local search: fast loading, the right keywords, and a fully set-up Google Business Profile.</p></details>
+    <details><summary>What happens after launch?</summary><p>You own your website. Our monthly care plans, from R499/month, cover hosting, security, backups and updates, so you never have to worry about it.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="wrap" style="padding-bottom:96px">
+  <div class="cta reveal">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <h2>Let’s build the website your business deserves.</h2>
+      <p>Book a free 20-minute call. We’ll review your current site and show you exactly where you’re leaving money on the table — no obligation.</p>
+    </div>
+    <!--
+      CONTACT FORM
+      Right now the form opens the visitor's email app with their details filled in, addressed to you.
+      To receive enquiries straight to your inbox instead, create a free form at https://formspree.io
+      and paste your form ID below (it looks like "xyzabcde"). Nothing else needs to change.
+    -->
+    <form id="lead" data-formspree-id="" novalidate>
+      <label>Your name<input name="name" type="text" autocomplete="name" placeholder="Jane Smith" required></label>
+      <label>Business name<input name="business" type="text" autocomplete="organization" placeholder="Your business"></label>
+      <label>Email or WhatsApp number<input name="contact" type="text" placeholder="you@business.com" required></label>
+      <label>What do you need? (optional)<textarea name="message" placeholder="Tell us a little about your business"></textarea></label>
+      <button class="btn btn-light" type="submit" style="margin-top:8px">Book my free call</button>
+      <p class="form-note">Or email us directly: <a href="mailto:craftandcodeza@gmail.com">craftandcodeza@gmail.com</a></p>
+      <p class="thanks" id="thanks" role="status">Thank you! We’ll be in touch within one working day.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <span>© <span id="yr">2026</span> Craft &amp; Code ZA · craftncode.co.za · Websites that grow small businesses</span>
+  <span style="display:flex;gap:24px;flex-wrap:wrap"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="mailto:craftandcodeza@gmail.com">craftandcodeza@gmail.com</a></span>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Fade sections in as you scroll
+const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+  entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 }) : null;
+document.querySelectorAll('.reveal').forEach((el) => io ? io.observe(el) : el.classList.add('in'));
+
+// Contact form
+const form = document.getElementById('lead');
+form.addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const d = new FormData(form);
+  if (!d.get('name') || !d.get('contact')) { form.querySelector(':invalid')?.focus(); return; }
+  const id = form.dataset.formspreeId;
+  if (id) {
+    try {
+      const r = await fetch('https://formspree.io/f/' + id, { method: 'POST', body: d, headers: { Accept: 'application/json' } });
+      if (r.ok) { form.reset(); document.getElementById('thanks').style.display = 'block'; return; }
+    } catch (e) {}
+  }
+  const body = `Name: ${d.get('name')}\nBusiness: ${d.get('business')}\nContact: ${d.get('contact')}\n\n${d.get('message')}`;
+  window.location.href = 'mailto:craftandcodeza@gmail.com?subject=' + encodeURIComponent('Free call request — ' + d.get('name')) + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
