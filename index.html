@@ -18,7 +18,7 @@
 <style>
 :root{--ink:#0E0F13;--paper:#F4F2EC;--acc:#E2582A;--card:#17181E;--line:#262830;--muted:#B4B1A9;--soft:#A9A69E}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0;letter-spacing:-0.02em}
 p{margin:0}
@@ -46,7 +46,9 @@ img{max-width:100%}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 
 /* nav */
-.nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(14,15,19,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.topbar.scrolled{border-bottom-color:#23252C;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.nav{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
 .logo{display:flex;align-items:baseline;gap:6px;color:var(--paper);line-height:1;white-space:nowrap}
 .logo .lc{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:600;font-size:30px;letter-spacing:-0.02em}
 .logo .ln{font-family:Caveat,cursive;font-weight:700;font-size:34px;color:var(--acc)}
@@ -56,7 +58,8 @@ img{max-width:100%}
 .links{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px}
 .links a.l{color:#C9C6BE;transition:color .2s}.links a.l:hover{color:var(--paper)}
 .links .btn{min-height:44px;padding:11px 20px;font-size:15px}
-@media (max-width:820px){.links a.l{display:none}}
+.mobile-cta{display:none!important;min-height:40px;padding:9px 16px;font-size:14px;white-space:nowrap}
+@media (max-width:820px){.links{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:20px;font-size:14px;scrollbar-width:none}.links::-webkit-scrollbar{display:none}.links a.l{white-space:nowrap}.links .btn{display:none}.mobile-cta{display:inline-flex!important}.nav{padding-top:12px;padding-bottom:12px}html{scroll-padding-top:120px}}
 
 /* hero */
 .hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:64px;align-items:center;padding-top:64px;padding-bottom:96px}
@@ -173,8 +176,10 @@ footer a{color:#8F8C85}footer a:hover{color:var(--paper)}
 </head>
 <body>
 
+<div class="topbar" id="topbar">
 <header class="wrap nav">
   <a href="#top" class="logo" aria-label="CraftNCode ZA home"><span class="lc">craft</span><span class="ln">n</span><span class="lk">code</span><span class="za">ZA</span></a>
+  <a class="btn btn-light mobile-cta" href="#contact">Book a free call</a>
   <nav class="links" aria-label="Main">
     <a class="l" href="#services">Services</a>
     <a class="l" href="#revenue">New revenue</a>
@@ -183,6 +188,7 @@ footer a{color:#8F8C85}footer a:hover{color:var(--paper)}
     <a class="btn btn-light" href="#contact">Book a free call</a>
   </nav>
 </header>
+</div>
 
 <main id="top">
 <section class="wrap hero">
@@ -366,6 +372,11 @@ footer a{color:#8F8C85}footer a:hover{color:var(--paper)}
 
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Menu bar gets a subtle edge once you scroll
+const bar = document.getElementById('topbar');
+const onScroll = () => bar.classList.toggle('scrolled', window.scrollY > 10);
+window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
 // Fade sections in as you scroll
 const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
